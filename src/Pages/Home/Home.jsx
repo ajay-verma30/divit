@@ -114,9 +114,9 @@ function Home() {
             Our Services
         </h4>
             <Row className="g-4">
-            <Col xs={12} md={4} className="d-flex">
+            <Col xs={12} md={3} className="d-flex">
                 <Card className="h-100">
-                    <Card.Img variant='top' src="Images/home.png"/>
+                    <Card.Img variant='top' src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&h=300&fit=crop" style={{objectFit: 'cover', height: '200px'}}/>
                     <Card.Body>
                         <Card.Title>Doctor On Call</Card.Title>
                         <Card.Text>Our DHA-licensed doctors provide complete care — from consultation to diagnosis and treatment — arriving at your home quickly whenever you need them.</Card.Text>
@@ -126,24 +126,36 @@ function Home() {
                     </Card.Footer>
                 </Card>
             </Col>
-            <Col xs={12} md={4} className="d-flex">
+            <Col xs={12} md={3} className="d-flex">
                 <Card className="h-100">
-                    <Card.Img variant='top' src="Images/child.png"/>
+                    <Card.Img variant='top' src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=500&h=300&fit=crop" style={{objectFit: 'cover', height: '200px'}}/>
                     <Card.Body>
                         <Card.Title>Pediatrician On Call & Childcare Services</Card.Title>
-                        <Card.Text>Your child’s health and happiness come first — our expert pediatricians provide gentle, professional care in the comfort of your home.</Card.Text>
+                        <Card.Text>Your child's health and happiness come first — our expert pediatricians provide gentle, professional care in the comfort of your home.</Card.Text>
                     </Card.Body>
                     <Card.Footer className='text-center'>
                         <Button>Book Now</Button>
                     </Card.Footer>
                 </Card>
             </Col>
-            <Col xs={12} md={4} className="d-flex">
+            <Col xs={12} md={3} className="d-flex">
                 <Card className="h-100">
-                    <Card.Img variant='top' src="Images/physio.png"/>
+                    <Card.Img variant='top' src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&h=300&fit=crop" style={{objectFit: 'cover', height: '200px'}}/>
                     <Card.Body>
                         <Card.Title>Physiotherapy At Home</Card.Title>
                         <Card.Text>Get customized therapy sessions that fit your needs — recover and heal without ever leaving your couch.</Card.Text>
+                    </Card.Body>
+                    <Card.Footer className='text-center'>
+                        <Button>Book Now</Button>
+                    </Card.Footer>
+                </Card>
+            </Col>
+            <Col xs={12} md={3} className="d-flex">
+                <Card className="h-100">
+                    <Card.Img variant='top' src="Images/ambulance.jpg"/>
+                    <Card.Body>
+                        <Card.Title>Preventive Health Checkups</Card.Title>
+                        <Card.Text>Stay on top of your health with comprehensive home assessments — early detection and routine checks without the need to travel.</Card.Text>
                     </Card.Body>
                     <Card.Footer className='text-center'>
                         <Button>Book Now</Button>
@@ -155,21 +167,10 @@ function Home() {
         <br/>
 
         <Row className="g-4">
-            <Col xs={12} md={4} className="d-flex">
-                <Card className="h-100">
-                    <Card.Img variant='top' src="Images/health.png"/>
-                    <Card.Body>
-                        <Card.Title>Preventive Health Checkups</Card.Title>
-                        <Card.Text>Stay on top of your health with comprehensive home assessments — early detection and routine checks without the need to travel.</Card.Text>
-                    </Card.Body>
-                    <Card.Footer className='text-center'>
-                        <Button>Book Now</Button>
-                    </Card.Footer>
-                </Card>
-            </Col>
-            <Col xs={12} md={4} className="d-flex">
-                <Card className="h-100">
-                    <Card.Img variant='top' src="Images/dna.png"/>
+            
+            <Col xs={12} md={3} className="d-flex">
+                <Card className="h-80">
+                    <Card.Img variant='top' src="Images/dna.jpg"/>
                     <Card.Body>
                         <Card.Title>DNA Testing at Home</Card.Title>
                         <Card.Text>Obtain secure, professional DNA testing from the privacy of your home, delivering reliable insights without the need for clinic visits.</Card.Text>
@@ -179,9 +180,9 @@ function Home() {
                     </Card.Footer>
                 </Card>
             </Col>
-            <Col xs={12} md={4} className="d-flex">
-                <Card className="h-100">
-                    <Card.Img variant='top' src="Images/delivery.png"/>
+            <Col xs={12} md={3} className="d-flex">
+                <Card className="h-80">
+                    <Card.Img variant='top' src="Images/medicine.jpg" style={{height:"170px", objectFit:"cover"}}/>
                     <Card.Body>
                         <Card.Title>Teleconsultation + Medicine Delivery</Card.Title>
                         <Card.Text>Access instant consultations with our doctors and have prescribed medications delivered to your home, ensuring timely care wherever you are.</Card.Text>
