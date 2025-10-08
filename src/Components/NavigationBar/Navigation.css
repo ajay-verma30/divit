@@ -1,0 +1,76 @@
+.custom-navbar-background{
+    background-color: #556B2F;
+}
+
+.nav-link{
+    color: rgb(232, 232, 208);
+}
+
+.nav-link:hover{
+    color: rgb(78, 78, 78);
+}
+
+/* Base styles */
+.custom-navbar-background {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand,
+.nav-link,
+.nav-dropdown-item {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: rgb(232, 232, 208) !important;
+  transition: color 0.3s ease;
+}
+
+/* Default font sizes (desktop) */
+.navbar-brand {
+  font-size: 1.6rem;
+}
+
+.nav-link{
+    font-weight: 100 !important;
+}
+.nav-dropdown-item {
+  font-size: 1.1rem;
+}
+
+/* Hover effects */
+.nav-link:hover,
+.nav-dropdown-item:hover {
+  color: rgb(158, 158, 136) !important;
+}
+
+/* Medium screens (tablets, ≤992px) */
+@media (max-width: 992px) {
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+  .nav-link,
+  .nav-dropdown-item {
+    font-size: 1rem;
+  }
+}
+
+/* Small screens (phones, ≤768px) */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+  .nav-link,
+  .nav-dropdown-item {
+    font-size: 0.95rem;
+  }
+}
+
+/* Extra small screens (≤480px) */
+@media (max-width: 480px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+  .nav-link,
+  .nav-dropdown-item {
+    font-size: 0.9rem;
+  }
+}
